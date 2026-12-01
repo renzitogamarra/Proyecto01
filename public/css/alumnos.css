@@ -1,0 +1,75 @@
+/* Colores tomados del logo: azul, amarillo y rojo */
+:root {
+  --at-navy: #1b3a8f;
+  --at-navy-d: #142b6b;
+  --at-yellow: #ffe100;
+  --at-red: #d4141c;
+  --at-bg: #f3f5fa;
+  --bs-primary: var(--at-navy);
+  --bs-primary-rgb: 27, 58, 143;
+  --bs-link-color: var(--at-navy);
+}
+body {
+  background: var(--at-bg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main { flex: 1 0 auto; }
+footer { margin-top: auto; }
+
+.btn-primary { --bs-btn-bg: var(--at-navy); --bs-btn-border-color: var(--at-navy); --bs-btn-hover-bg: var(--at-navy-d); --bs-btn-hover-border-color: var(--at-navy-d); --bs-btn-active-bg: var(--at-navy-d); --bs-btn-disabled-bg: var(--at-navy); }
+.btn-warning { --bs-btn-bg: var(--at-yellow); --bs-btn-border-color: var(--at-yellow); --bs-btn-color: var(--at-navy-d); --bs-btn-hover-bg: #f0d300; --bs-btn-hover-border-color: #f0d300; --bs-btn-hover-color: var(--at-navy-d); --bs-btn-active-bg: #e0c500; --bs-btn-active-color: var(--at-navy-d); }
+.form-control:focus, .form-select:focus { border-color: var(--at-navy); box-shadow: 0 0 0 .25rem rgba(27,58,143,.18); }
+
+.user-chip { color: #cfd6ea; font-size: .92rem; }
+.brand-logo { display: block; width: 80px; height: auto; }
+
+/* Cabecera de la página */
+.page-head { background: var(--at-navy); color: #fff; padding: 34px 0 52px; margin-bottom: -26px; border-bottom: 6px solid var(--at-yellow); }
+.page-head h1 { font-weight: 800; font-size: clamp(1.7rem, 3vw, 2.3rem); margin: 0 0 4px; }
+.page-head p { color: #c9d3f0; }
+
+/* Tarjetas de resumen */
+.stats { position: relative; }
+.stat { background: #fff; border-radius: 14px; padding: 16px 18px; display: flex; gap: 12px; align-items: center; box-shadow: 0 2px 8px rgba(20,43,107,.08); height: 100%; }
+.stat i { flex: 0 0 auto; font-size: 1.9rem; }
+.stat-copy { min-width: 0; }
+.stat b, .stat span { display: block; }
+.stat b { font-size: 1.8rem; line-height: 1.1; font-weight: 800; }
+.stat span { color: #6b7488; font-size: .88rem; }
+.stat--navy { background: var(--at-navy-d); color: #fff; }
+.stat--navy i { color: var(--at-yellow); }
+.stat--navy span { color: #bcc8ec; }
+
+/* Tabla */
+.panel { border: 0; border-radius: 14px; overflow: hidden; }
+.panel .card-body { padding: 18px 20px; }
+thead th { background: #eef1f8; color: #3b4660; font-weight: 600; font-size: .9rem; padding: .8rem 1rem; white-space: nowrap; }
+tbody td { padding: .85rem 1rem; }
+td.nom { font-weight: 600; }
+.badge-estado { padding: .35em .8em; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+.badge-estado.Activo { background: #dcf3e6; color: #17653a; }
+.badge-estado.Inactivo { background: #e8ebf1; color: #4a5568; }
+.badge-estado.Egresado { background: #fff4b8; color: #6e5a00; }
+.btn-accion { --bs-btn-padding-y: .25rem; --bs-btn-padding-x: .65rem; --bs-btn-font-size: .85rem; }
+
+.empty { text-align: center; padding: 52px 16px; color: #6b7488; }
+.empty i { font-size: 2.6rem; color: #b6bfd6; }
+.empty .t { font-weight: 700; color: #1f2a44; margin: 8px 0 2px; font-size: 1.1rem; }
+.empty .d { margin: 0; }
+.empty[hidden] {
+  display: none !important;
+}
+
+
+/* Aviso */
+.toast { background: var(--at-navy-d); color: #fff; border-left: 5px solid var(--at-yellow) !important; }
+.toast.error { border-left-color: #ff6b70 !important; }
+
+.modal-content { border: 0; border-radius: 16px; }
+.modal-header { border-bottom-color: #e6e9f2; }
+.modal-footer { border-top-color: #e6e9f2; }
+
+@media (max-width: 575px) { .page-head .btn { width: 100%; } }
